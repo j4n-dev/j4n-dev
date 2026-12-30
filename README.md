@@ -10,8 +10,6 @@
 ![Focus: .NET](https://img.shields.io/badge/Focus-.NET-0B1020?style=flat-square&logo=dotnet&logoColor=A78BFA)
 ![Curiosity: enabled](https://img.shields.io/badge/Curiosity-enabled-0B1020?style=flat-square&logo=gnubash&logoColor=2DD4BF)
 
-[About](#-about-me) · [Engineering](#-what-i-do) · [Tech stack](#-tech-stack) · [Side projects](#-side-quests) · [Activity](#-github-activity)
-
 </div>
 
 ---
