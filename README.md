@@ -177,19 +177,6 @@ I like experimenting with Minecraft plugins, modpacks and ComputerCraft automati
 </tr>
 </table>
 
-## 📈 GitHub activity
-
-<div align="center">
-
-<img height="165" alt="GitHub statistics for j4n-dev" src="https://github-readme-stats.vercel.app/api?username=j4n-dev&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=38BDF8&amp;text_color=E2E8F0&amp;icon_color=A78BFA&amp;hide_rank=true" />
-<img height="165" alt="Top languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=j4n-dev&amp;layout=compact&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=38BDF8&amp;text_color=E2E8F0&amp;langs_count=6" />
-
-</div>
-
-Most of my professional work is in private repositories, so the numbers above only
-represent a slice of what I actually do. My public repositories are a collection
-of personal projects, experiments and things I've built while learning.
-
 ---
 
 <div align="center">
