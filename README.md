@@ -4,7 +4,7 @@
 
 # Hey, I'm Jan. 👋
 
-<img alt="Building software. Connecting systems. Figuring things out." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=19&amp;duration=3200&amp;pause=1200&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=Building+software.;Connecting+systems.;Figuring+things+out." />
+<img alt="Building software. Connecting systems. Figuring things out." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=19&amp;duration=3200&amp;pause=1200&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=Building+software.;Connecting+systems.;Figuring+things+out.;Being a nerd.;" />
 
 ![Location: Munich, Germany](https://img.shields.io/badge/Location-Munich%2C%20Germany-0B1020?style=flat-square&logo=googlemaps&logoColor=38BDF8)
 ![Focus: .NET](https://img.shields.io/badge/Focus-.NET-0B1020?style=flat-square&logo=dotnet&logoColor=A78BFA)
