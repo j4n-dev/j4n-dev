@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="j4n.dev — Software Engineering, Systems & Automation" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1020,50:312E81,100:0891B2&amp;height=220&amp;section=header&amp;text=j4n.dev&amp;fontSize=76&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=Software%20Engineering%20%2F%20Systems%20%2F%20Automation&amp;descSize=17&amp;descAlignY=62&amp;animation=fadeIn" />
+<img width="100%" alt="j4n.dev - Software Engineering, Systems & Automation" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1020,50:312E81,100:0891B2&amp;height=220&amp;section=header&amp;text=j4n.dev&amp;fontSize=76&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=Software%20Engineering%20%2F%20Systems%20%2F%20Automation&amp;descSize=17&amp;descAlignY=62&amp;animation=fadeIn" />
 
 # Hey, I'm Jan. 👋
 
@@ -57,7 +57,7 @@ I like working across technical boundaries rather than limiting myself to a sing
 Whether it's a legacy application, an authentication flow, an infrastructure issue or a new idea,
 I enjoy understanding the problem, learning what I need to know and building a solution.
 
-> The goal isn't to use as many technologies as possible — it's to find the right solution for the problem.
+> The goal isn't to use as many technologies as possible - it's to find the right solution for the problem.
 
 ```mermaid
 flowchart TD
